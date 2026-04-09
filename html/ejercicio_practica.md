@@ -1,0 +1,1 @@
+Crear una página de perfil de usuario mostrando datos estáticos (nombre, email, teléfono, dirección) con estilos CSS embebidos y condicionales para mostrar/ocultar información.
